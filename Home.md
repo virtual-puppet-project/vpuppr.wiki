@@ -11,3 +11,5 @@ Unlike `.vrm` files, `.glb` does not provide any specification for humanoid feat
 6. Fill out logic that needs to be updated every 1/60th of a second. The built-in [VRMModel.gd](https://github.com/you-win/openseeface-gd/blob/master/entities/vrm/VRMModel.gd) script has an example of how the eyes and mouth are manipulated using the [tracking-data](https://github.com/you-win/openseeface-gd/blob/master/utils/OpenSeeGD.gd#L20).
 7. Re-export the project using a template from my Godot [fork](https://github.com/you-win/godot/releases). These custom templates are needed because Godot does not allow for runtime `.glb` loading by default.
 8. Run the exported program and load in your new `.tscn` file.
+
+If there are any questions about this process, please ask in the [Discord!](https://discord.gg/6mcdWWBkrr)
