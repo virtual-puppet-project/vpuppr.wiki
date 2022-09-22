@@ -1,5 +1,3 @@
-# Writing Custom Extensions <!-- omit in toc -->
-
 This document will go over how to create a custom vpuppr extension from scratch. It will
 be assumed that the developer has beginner-intermediate level knowledge of programming.
 
